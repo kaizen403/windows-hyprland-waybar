@@ -1,0 +1,85 @@
+/* ROG Profile Selector - Win11 Dark Theme */
+@theme "/dev/null"
+
+* {
+    bg:           #202020;
+    bg-alt:       #2c2c2c;
+    bg-hover:     #333333;
+    fg:           #ffffff;
+    fg-dim:       #adadad;
+    accent:       #60cdff;
+    border-col:   rgba(255, 255, 255, 0.14);
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "Geist 12";
+}
+
+window {
+    width:            220px;
+    background-color: @bg;
+    border:           1px solid;
+    border-color:     @border-col;
+    border-radius:    8px;
+    padding:          0;
+
+    /* Position above taskbar, right side */
+    location:         south east;
+    anchor:           south east;
+    y-offset:         -54px;
+    x-offset:         -80px;
+}
+
+mainbox {
+    background-color: @bg;
+    padding:          6px;
+    border-radius:    8px;
+    children:         [ message, listview ];
+}
+
+message {
+    background-color: @bg;
+    padding:          10px 14px 6px 14px;
+    border:           0 0 1px 0;
+    border-color:     rgba(255, 255, 255, 0.08);
+}
+
+textbox {
+    background-color: inherit;
+    text-color:       @fg-dim;
+    font:             "Geist 11";
+}
+
+inputbar {
+    enabled: false;
+}
+
+listview {
+    columns:          1;
+    lines:            3;
+    fixed-height:     true;
+    border:           0;
+    spacing:          2px;
+    padding:          6px 0 0 0;
+    background-color: @bg;
+}
+
+element {
+    padding:          10px 14px;
+    border-radius:    4px;
+    background-color: @bg;
+    text-color:       @fg-dim;
+    cursor:           pointer;
+}
+
+element selected {
+    background-color: @bg-alt;
+    text-color:       @accent;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+    font:             "JetBrainsMono Nerd Font 12";
+    vertical-align:   0.5;
+}

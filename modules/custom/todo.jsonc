@@ -1,0 +1,11 @@
+{
+    "custom/todo": {
+        "format": " Todo",
+        "tooltip": true,
+        "exec": "$HOME/.local/share/bin/todo.sh --tooltip",
+        "exec-if": "test -f $HOME/.local/share/bin/todo.sh",
+        "on-click": "$HOME/.local/share/bin/todo.sh",
+        "interval": 30,
+        "tooltip-format": "{}"
+    }
+}

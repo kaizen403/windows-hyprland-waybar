@@ -3,10 +3,15 @@
 		// "active-only":
 		// "hide-active":
 		// "all-outputs":
-		"format": "{icon}",
+		"format": "{name}",
 		"format-icons": {
-			"active": "",
-			"default": ""
+			"1": "1",
+			"2": "2",
+			"3": "3",
+			"4": "4",
+			"5": "5",
+			"active": "",
+			"default": ""
 		},
 		"persistent-workspaces": {
 			"*": 5

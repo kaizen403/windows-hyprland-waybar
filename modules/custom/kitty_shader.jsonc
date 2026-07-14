@@ -1,0 +1,10 @@
+{
+	"custom/kitty_shader": {
+		"exec": "if [ -f ~/.config/kitty/.use_shader ]; then echo '🌊'; else echo '<span foreground=\"#444444\">🌊</span>'; fi",
+		"interval": 2,
+		"format": "{}",
+		"on-click": "~/.local/bin/toggle-kitty-shader",
+		"tooltip": true,
+		"tooltip-format": "Toggle Kitty Water Shader"
+	}
+}

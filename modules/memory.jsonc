@@ -12,17 +12,8 @@
 		},
 		"min-length": 7,
 		"max-length": 7,
-		// "align":
-		// "justify":
-		// "on-click":
-		// "on-click-middle":
-		// "on-click-right":
-		// "on-update":
-		// "on-scroll-up":
-		// "on-scroll-down":
-		// "smooth-scrolling-threshold":
-		// "tooltip":
-		"tooltip-format": "Memory Used: {used:0.0f}/{total:0.0f} GB"
+		"on-click": "~/.config/waybar/scripts/ram-info.sh",
+		"tooltip-format": "Memory: {used:0.1f}/{total:0.1f} GB ({percentage}%)\nClick for details"
 		// "menu":
 		// "menu-file":
 		// "menu-actions":

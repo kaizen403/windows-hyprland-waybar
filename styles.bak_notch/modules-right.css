@@ -1,0 +1,55 @@
+#temperature {
+  color: @fg-dim;
+}
+
+#memory {
+  color: @fg-bright;
+}
+
+#cpu {
+  color: @fg-bright;
+}
+
+#clock.time {
+  color: @fg-bright;
+}
+
+#network {
+  padding: 0 6px;
+  color: @fg-dim;
+}
+
+#battery {
+  color: @fg-bright;
+}
+
+#custom-hyprwhspr {
+  padding: 0 8px;
+  color: @fg-dim;
+}
+#custom-hyprwhspr.ready {
+  color: @fg-dim;
+}
+#custom-hyprwhspr.recording {
+  color: @accent-blue;
+}
+#custom-hyprwhspr.processing {
+  color: @fg-bright;
+}
+#custom-hyprwhspr.error {
+  color: @critical;
+}
+
+#custom-power_menu {
+  border-radius: 8px;
+  padding: 0 12px;
+  color: @fg-dim;
+}
+#custom-power_menu:hover {
+  background-color: @bg-raised;
+  color: @accent-blue;
+}
+
+#custom-kitty_shader {
+  padding: 0 6px;
+}

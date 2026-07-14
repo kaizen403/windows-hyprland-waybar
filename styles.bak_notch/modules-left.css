@@ -1,0 +1,34 @@
+#custom-user {
+  padding-right: 10px;
+}
+
+#workspaces {
+  padding: 0 2px;
+}
+
+#workspaces button label {
+  font-style: italic;
+  font-size: 14px;
+  color: @fg-dim;
+}
+
+#workspaces button.active label,
+#workspaces button.focused label {
+  color: @accent-blue;
+  font-style: italic;
+}
+
+#window {
+  margin-left: 8px;
+  font-style: italic;
+  color: @fg-dim;
+}
+
+#window image {
+  background: none;
+  -gtk-icon-style: symbolic;
+}
+
+#window label {
+  font-style: italic;
+}

@@ -1,34 +1,47 @@
 * {
-	color: @main-fg;
+  color: @main-fg;
 }
 
 .module {
-	margin-bottom: -1px;
+  padding: 0;
 }
 
 #waybar {
-	background-color: @outline;
+  background-color: @bar-bg;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
+
 #waybar > box {
-	margin: 4px;
-	background-color: @main-bg;
+  background-color: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.modules-left,
+.modules-right,
+.modules-center {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0 4px;
+  margin: 0;
 }
 
 button {
-	border-radius: 16px;
-	min-width: 16px;
-	padding: 0 10px;
+  border-radius: 4px;
+  min-width: 20px;
+  padding: 4px 8px;
+  margin: 4px 1px;
 }
 button:hover {
-	background-color: @hover-bg;
-	color: @hover-fg;
+  background-color: rgba(255, 255, 255, 0.06);
 }
 
 tooltip {
-	border: 2px solid @main-br;
-	border-radius: 10px;
-	background-color: @main-bg;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  background-color: #2c2c2c;
 }
 tooltip > box {
-	padding: 0 6px;
+  padding: 6px 10px;
 }

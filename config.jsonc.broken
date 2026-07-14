@@ -1,0 +1,129 @@
+{
+  "include": [
+    "~/.config/waybar/modules/hyprland/workspaces.jsonc",
+    "~/.config/waybar/modules/hyprland/window.jsonc",
+    "~/.config/waybar/modules/clock.jsonc",
+    "~/.config/waybar/modules/network.jsonc",
+    "~/.config/waybar/modules/battery.jsonc",
+    "~/.config/waybar/modules/pulseaudio.jsonc",
+    "~/.config/waybar/modules/memory.jsonc",
+    "/home/kaizen/.config/waybar/hyprwhspr-module.jsonc",
+  ],
+
+  "modules-left": ["custom/taskview", "custom/weather"],
+  "modules-center": [
+    "custom/start",
+    "custom/search",
+    "image#files",
+    "image#firefox",
+    "hyprland/workspaces",
+  ],
+  "modules-right": [
+    "custom/chevron",
+    "custom/hyprwhspr",
+    "network",
+    "pulseaudio#output",
+    "memory",
+    "battery",
+    "custom/rog",
+    "custom/tray_div",
+    "clock#wintime",
+    "custom/notif",
+  ],
+
+  "layer": "top",
+  "position": "bottom",
+  "height": 48,
+  "width": 0,
+  "margin": 0,
+  "spacing": 0,
+  "mode": "dock",
+  "reload_style_on_change": true,
+
+  "custom/start": {
+    "format": "󰍲",
+    "on-click": "pkill -x rofi || ~/.config/waybar/scripts/win11-icons.sh",
+    "tooltip": true,
+    "tooltip-format": "Start",
+  },
+
+  "custom/search": {
+    "format": "󰍉",
+    "on-click": "pkill -x rofi || ~/.local/share/bin/rofilaunch.sh d",
+    "tooltip": true,
+    "tooltip-format": "Search",
+  },
+
+  "custom/taskview": {
+    "format": "󰖯",
+    "on-click": "hyprctl dispatch overview:toggle 2>/dev/null || hyprctl dispatch hyprexpo:expo toggle 2>/dev/null || true",
+    "tooltip": true,
+    "tooltip-format": "Task View",
+  },
+
+  "image#files": {
+    "format": "󰝰",
+    "on-click": "dolphin",
+    "tooltip": true,
+    "tooltip-format": "File Explorer",
+  },
+
+  "image#firefox": {
+    "format": "",
+    "on-click": "firefox",
+    "tooltip": true,
+    "tooltip-format": "Firefox",
+  },
+
+  "custom/weather": {
+    "format": "{}",
+    "exec": "~/.config/waybar/scripts/weather.sh",
+    "return-type": "json",
+    "interval": 600,
+    "tooltip": true,
+  },
+
+  "custom/chevron": {
+    "format": "󰅃",
+    "tooltip": true,
+    "tooltip-format": "Show hidden icons",
+  },
+
+  "custom/tray_div": {
+    "format": "",
+    "tooltip": false,
+  },
+
+  "custom/notif": {
+    "format": "󰂚",
+    "on-click": "swaync-client -t 2>/dev/null || true",
+    "tooltip": true,
+    "tooltip-format": "Notifications",
+  },
+
+  "custom/rog": {
+    "format": "{}",
+    "exec": "~/.config/waybar/scripts/rog-profile.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "pkill -x rofi || ~/.config/waybar/scripts/rog-menu.sh",
+    "tooltip": true,
+    "signal": 9,
+  },
+
+  "clock#wintime": {
+    "format": "{:%I:%M %p\n%Y-%m-%d}",
+    "tooltip-format": "<b>{:%A, %B %d, %Y}</b>\n{calendar}",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 6,
+      "format": {
+        "months": "<span><b>{}</b></span>",
+        "days": "<span>{}</span>",
+        "weekdays": "<span><i>{}</i></span>",
+        "today": "<span><b><u>{}</u></b></span>",
+      },
+    },
+    "on-click": "~/.config/waybar/scripts/toggle-calendar.sh",
+  },
+}

@@ -15,14 +15,15 @@
 		// "max-length":
 		// "align":
 		// "justify":
-		// "on-click":
+		"on-click": "eww open --toggle menu && hyprctl dispatch submap eww",
 		// "on-click-middle":
 		// "on-click-right":
 		// "on-update":
 		// "on-scroll-up":
 		// "on-scroll-down":
 		// "smooth-scrolling-threshold":
-		"tooltip": false
+		"tooltip": true,
+		"tooltip-format": "📋 Click for Todo"
 		// "tooltip-format":
 		// "escape":
 		// "menu":

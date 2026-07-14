@@ -1,6 +1,6 @@
 {
 	"network": {
-		// "interface":
+		"interface": "wlan0",
 		// "rfkill":
 		"interval": 10,
 		// "family":

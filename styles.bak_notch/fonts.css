@@ -1,0 +1,22 @@
+* {
+  font-family: "Geist", "Siji", "Material Icons", sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+}
+
+#custom-user,
+#window label,
+#mpris,
+tooltip label {
+  font-weight: 600;
+}
+
+#workspaces button.active label,
+#workspaces button.focused label,
+#custom-distro {
+  font-size: 14px;
+}
+
+#custom-power_menu {
+  font-size: 12px;
+}

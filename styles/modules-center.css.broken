@@ -1,0 +1,86 @@
+#custom-start {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @accent-blue;
+  border-radius: 4px;
+}
+#custom-start:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+#custom-search {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @fg-dim;
+  border-radius: 4px;
+}
+#custom-search:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
+}
+
+#custom-taskview {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @fg-dim;
+  border-radius: 4px;
+}
+#custom-taskview:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
+}
+
+#custom-pin_files {
+  padding: 4px 10px;
+  margin: 4px 2px;
+  border-radius: 4px;
+  color: #f0c746;
+  font-size: 18px;
+}
+#custom-pin_files:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+#custom-pin_firefox {
+  padding: 4px 10px;
+  margin: 4px 2px;
+  border-radius: 4px;
+  color: #e66000;
+  font-size: 18px;
+}
+#custom-pin_firefox:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+#workspaces {
+  padding: 0 2px;
+}
+
+#workspaces button {
+  padding: 4px 12px;
+  margin: 4px 1px;
+  color: @fg-dim;
+  border-radius: 4px;
+  border-bottom: none;
+  min-height: unset;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+  color: @fg-bright;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-bottom: 3px solid @accent-blue;
+  border-radius: 4px;
+  padding-bottom: 1px;
+}
+
+#workspaces button:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
+}
+
+#workspaces button label {
+  font-style: normal;
+  font-size: 12px;
+  color: inherit;
+}

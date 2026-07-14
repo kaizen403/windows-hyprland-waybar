@@ -1,119 +1,86 @@
-/*------------------
-    window count
-------------------*/
-
-#windowcount {
-	margin-right: 12px;
+#custom-start {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @accent-blue;
+  border-radius: 4px;
 }
-#windowcount label {
-	color: @hover-fg;
-}
-
-/*-----------------
-    temperature
------------------*/
-
-#custom-left_div.2 {
-	color: @temperature;
-}
-#temperature {
-	background-color: @temperature;
+#custom-start:hover {
+  background-color: rgba(255, 255, 255, 0.06);
 }
 
-/*------------
-    memory
-------------*/
-
-#custom-left_div.3 {
-	background-color: @temperature;
-	color: @memory;
+#custom-search {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @fg-dim;
+  border-radius: 4px;
 }
-#memory {
-	background-color: @memory;
-}
-
-/*---------
-    cpu
----------*/
-
-#custom-left_div.4 {
-	background-color: @memory;
-	color: @cpu;
-}
-#cpu {
-	background-color: @cpu;
-}
-#custom-left_inv.1 {
-	color: @cpu;
+#custom-search:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
 }
 
-/*-----------------
-    distro icon
------------------*/
-
-#custom-left_div.5,
-#custom-right_div.2 {
-	color: @accent;
+#custom-taskview {
+  padding: 4px 12px;
+  margin: 4px 2px;
+  color: @fg-dim;
+  border-radius: 4px;
 }
-#custom-distro {
-	padding: 0 10px 0 5px;
-	background-color: @accent;
-	color: @main-bg;
+#custom-taskview:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
 }
 
-/*--------------------
-    idle inhibitor
---------------------*/
-
-#custom-right_inv.1 {
-	color: @time;
+#custom-pin_files {
+  padding: 4px 10px;
+  margin: 4px 2px;
+  border-radius: 4px;
+  color: #f0c746;
+  font-size: 18px;
 }
-#idle_inhibitor {
-	background-color: @time;
-}
-
-/*----------
-    time
-----------*/
-
-#clock.time {
-	padding-right: 6px;
-	background-color: @time;
-}
-#custom-right_div.3 {
-	background-color: @date;
-	color: @time;
+#custom-pin_files:hover {
+  background-color: rgba(255, 255, 255, 0.06);
 }
 
-/*----------
-    date
-----------*/
-
-#clock.date {
-	padding-left: 6px;
-	background-color: @date;
+#custom-pin_firefox {
+  padding: 4px 10px;
+  margin: 4px 2px;
+  border-radius: 4px;
+  color: #e66000;
+  font-size: 18px;
 }
-#custom-right_div.4 {
-	background-color: @tray;
-	color: @date;
+#custom-pin_firefox:hover {
+  background-color: rgba(255, 255, 255, 0.06);
 }
 
-/*-----------------
-    system tray
------------------*/
+#workspaces {
+  padding: 0 2px;
+}
 
-#network {
-	background-color: @tray;
-	padding: 0 6px 0 4px;
+#workspaces button {
+  padding: 4px 12px;
+  margin: 4px 1px;
+  color: @fg-dim;
+  border-radius: 4px;
+  border-bottom: none;
+  min-height: unset;
 }
-#bluetooth {
-	background-color: @tray;
-	padding: 0 5px;
+
+#workspaces button.active,
+#workspaces button.focused {
+  color: @fg-bright;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-bottom: 3px solid @accent-blue;
+  border-radius: 4px;
+  padding-bottom: 1px;
 }
-#custom-system_update {
-	background-color: @tray;
-	padding: 0 8px 0 2px;
+
+#workspaces button:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: @fg-bright;
 }
-#custom-right_div.5 {
-	color: @tray;
+
+#workspaces button label {
+  font-style: normal;
+  font-size: 12px;
+  color: inherit;
 }

@@ -1,19 +1,15 @@
 {
-	"hyprland/window": {
-		"format": "{}",
-		"rewrite": {
-			"": "Desktop",
-			"kitty": "Terminal",
-			"zsh": "Terminal",
-			"~": "Terminal"
-		},
-		// "separate-outputs":
-		// "icon":
-		// "icon-size":
-		// "min-length":
-		// "max-length":
-		// "tooltip":
-		"swap-icon-label": false
-		// "expand":
-	}
+  "hyprland/window": {
+    "format": "{title}",
+    "rewrite": {
+      "": "Desktop",
+      "kitty": "Terminal",
+      "zsh": "Terminal",
+      "~": "Terminal",
+      "OC \\| (.*)": " $1",
+    },
+    "icon": true,
+    "icon-size": 16,
+    "swap-icon-label": false,
+  },
 }

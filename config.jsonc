@@ -1,123 +1,129 @@
 {
-	/*
-	"include": [
-		"~/.config/waybar/modules/*.jsonc",
-		"~/.config/waybar/modules/custom/*.jsonc",
-		"~/.config/waybar/modules/hyprland/*.jsonc"
+  "include": [
+    "~/.config/waybar/modules/hyprland/workspaces.jsonc",
+    "~/.config/waybar/modules/hyprland/window.jsonc",
+    "~/.config/waybar/modules/clock.jsonc",
+    "~/.config/waybar/modules/network.jsonc",
+    "~/.config/waybar/modules/battery.jsonc",
+    "~/.config/waybar/modules/pulseaudio.jsonc",
+    "~/.config/waybar/modules/memory.jsonc",
+    "/home/kaizen/.config/waybar/hyprwhspr-module.jsonc",
+  ],
 
-		// modules that are not included by default:
-		// "~/.config/waybar/modules/extras/*.jsonc"
-	],
-	*/
+  "modules-left": ["custom/taskview", "custom/weather"],
+  "modules-center": [
+    "custom/start",
+    "custom/search",
+    "image#files",
+    "image#firefox",
+    "hyprland/workspaces",
+  ],
+  "modules-right": [
+    "custom/chevron",
+    "custom/hyprwhspr",
+    "network",
+    "pulseaudio#output",
+    "memory",
+    "battery",
+    "custom/rog",
+    "custom/tray_div",
+    "clock#wintime",
+    "custom/notif",
+  ],
 
-	"include": [
-		// modules-left
-		"~/.config/waybar/modules/custom/user.jsonc",
-		"~/.config/waybar/modules/hyprland/workspaces.jsonc",
-		"~/.config/waybar/modules/hyprland/window.jsonc",
+  "layer": "top",
+  "position": "bottom",
+  "height": 48,
+  "width": 0,
+  "margin": 0,
+  "spacing": 0,
+  "mode": "dock",
+  "reload_style_on_change": true,
 
-		// modules-center
-		"~/.config/waybar/modules/hyprland/windowcount.jsonc",
-		"~/.config/waybar/modules/temperature.jsonc",
-		"~/.config/waybar/modules/memory.jsonc",
-		"~/.config/waybar/modules/cpu.jsonc",
-		"~/.config/waybar/modules/custom/distro.jsonc",
-		"~/.config/waybar/modules/idle_inhibitor.jsonc",
-		"~/.config/waybar/modules/clock.jsonc",
-		"~/.config/waybar/modules/network.jsonc",
-		"~/.config/waybar/modules/bluetooth.jsonc",
-		"~/.config/waybar/modules/custom/system_update.jsonc",
+  "custom/start": {
+    "format": "󰍲",
+    "on-click": "pkill -x rofi || ~/.config/waybar/scripts/win11-icons.sh",
+    "tooltip": true,
+    "tooltip-format": "Start",
+  },
 
-		// modules-right
-		"~/.config/waybar/modules/mpris.jsonc",
-		"~/.config/waybar/modules/pulseaudio.jsonc",
-		"~/.config/waybar/modules/backlight.jsonc",
-		"~/.config/waybar/modules/battery.jsonc",
-		"~/.config/waybar/modules/custom/power_menu.jsonc",
+  "custom/search": {
+    "format": "󰍉",
+    "on-click": "pkill -x rofi || ~/.local/share/bin/rofilaunch.sh d",
+    "tooltip": true,
+    "tooltip-format": "Search",
+  },
 
-		"~/.config/waybar/modules/custom/dividers.jsonc"
+  "custom/taskview": {
+    "format": "󰖯",
+    "on-click": "hyprctl dispatch overview:toggle 2>/dev/null || hyprctl dispatch hyprexpo:expo toggle 2>/dev/null || true",
+    "tooltip": true,
+    "tooltip-format": "Task View",
+  },
 
-		// modules that are not included by default:
-		// "~/.config/waybar/modules/extras/taskbar.jsonc",
-		// "~/.config/waybar/modules/extras/tray.jsonc",
-		// "~/.config/waybar/modules/extras/wireplumber.jsonc"
-	],
+  "image#files": {
+    "format": "󰝰",
+    "on-click": "dolphin",
+    "tooltip": true,
+    "tooltip-format": "File Explorer",
+  },
 
-	/*------------
-	    layout
-	------------*/
+  "image#firefox": {
+    "format": "",
+    "on-click": "firefox",
+    "tooltip": true,
+    "tooltip-format": "Firefox",
+  },
 
-	"modules-left": [
-		"group/user",
-		"custom/left_div#1",
-		"hyprland/workspaces",
-		"custom/right_div#1",
-		"hyprland/window"
-	],
-	"modules-center": [
-		"hyprland/windowcount",
-		"custom/left_div#2",
-		"temperature",
-		"custom/left_div#3",
-		"memory",
-		"custom/left_div#4",
-		"cpu",
-		"custom/left_inv#1",
-		"custom/left_div#5",
-		"custom/distro",
-		"custom/right_div#2",
-		"custom/right_inv#1",
-		"idle_inhibitor",
-		"clock#time",
-		"custom/right_div#3",
-		"clock#date",
-		"custom/right_div#4",
-		"network",
-		"bluetooth",
-		"custom/system_update",
-		"custom/right_div#5"
-	],
-	"modules-right": [
-		"mpris",
-		"custom/left_div#6",
-		"group/pulseaudio",
-		"custom/left_div#7",
-		"backlight",
-		"custom/left_div#8",
-		"battery",
-		"custom/left_inv#2",
-		"custom/power_menu"
-	],
+  "custom/weather": {
+    "format": "{}",
+    "exec": "~/.config/waybar/scripts/weather.sh",
+    "return-type": "json",
+    "interval": 600,
+    "tooltip": true,
+  },
 
-	/*-------------
-	    options
-	-------------*/
+  "custom/chevron": {
+    "format": "󰅃",
+    "tooltip": true,
+    "tooltip-format": "Show hidden icons",
+  },
 
-	// "expand-center":
-	// "expand-left":
-	// "expand-right":
-	"layer": "top",
-	// "output":
-	// "position":
-	"height": 0,
-	"width": 0,
-	"margin": 0,
-	// "margin-top":
-	// "margin-left":
-	// "margin-bottom":
-	// "margin-right":
-	// "no-center":
-	"spacing": 0,
-	// "name":
-	"mode": "dock",
-	// "start_hidden":
-	// "modifier-reset":
-	// "exclusive":
-	// "fixed-center":
-	// "passthrough":
-	// "ipc":
-	// "id":
-	"reload_style_on_change": true
-	// "on-sigusr1":
-	// "on-sigusr2":
+  "custom/tray_div": {
+    "format": "",
+    "tooltip": false,
+  },
+
+  "custom/notif": {
+    "format": "󰂚",
+    "on-click": "swaync-client -t 2>/dev/null || true",
+    "tooltip": true,
+    "tooltip-format": "Notifications",
+  },
+
+  "custom/rog": {
+    "format": "{}",
+    "exec": "~/.config/waybar/scripts/rog-profile.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "pkill -x rofi || ~/.config/waybar/scripts/rog-menu.sh",
+    "tooltip": true,
+    "signal": 9,
+  },
+
+  "clock#wintime": {
+    "format": "{:%I:%M %p\n%Y-%m-%d}",
+    "tooltip-format": "<b>{:%A, %B %d, %Y}</b>\n{calendar}",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 6,
+      "format": {
+        "months": "<span><b>{}</b></span>",
+        "days": "<span>{}</span>",
+        "weekdays": "<span><i>{}</i></span>",
+        "today": "<span><b><u>{}</u></b></span>",
+      },
+    },
+    "on-click": "~/.config/waybar/scripts/toggle-calendar.sh",
+  },
 }

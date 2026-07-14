@@ -1,0 +1,23 @@
+/* monochrome + neon blue */
+
+/* backgrounds */
+@define-color bg-deep    #0a0a0a;
+@define-color bg-base    #121212;
+@define-color bg-surface #1a1a1a;
+@define-color bg-raised  #242424;
+
+/* text */
+@define-color fg-bright  #e0e0e0;
+@define-color fg-dim     #808080;
+@define-color fg-faded   #4a4a4a;
+
+/* accent */
+@define-color accent-blue #66ccff;
+
+/* border */
+@define-color border     #2a2a2a;
+
+/* states */
+@define-color warning    #b0b0b0;
+@define-color critical   #e0e0e0;
+@define-color charging   #66ccff;
